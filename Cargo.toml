@@ -6,7 +6,8 @@ default-run = "gear_vr_controller_rust"
 rust-version = "1.95"
 description = "Native Windows Bluetooth LE input bridge for Samsung Gear VR controllers"
 repository = "https://github.com/Tinnci/gear_vr_controller"
-license = "MIT"
+license-file = "LICENSE"
+publish = false
 
 [lints.clippy]
 expect_used = "warn"

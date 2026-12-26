@@ -17,6 +17,7 @@ allow = [
     "MIT",
     "Unicode-3.0",
 ]
+private = { ignore = true }
 
 [bans]
 multiple-versions = "warn"

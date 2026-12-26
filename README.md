@@ -206,5 +206,5 @@ unsigned. See [ROADMAP.md](ROADMAP.md) for remaining product work.
 - `src/admin_*`: restricted, authenticated, one-shot elevated recovery.
 - `scripts`: shared checks, runtime verification and packaging.
 
-Project source is MIT-licensed; see [LICENSE](LICENSE). Bundled Microsoft runtime
+Project source is licensed under MIT + No Capture License (MITNC-1.1); see [LICENSE](LICENSE). Bundled Microsoft runtime
 components have their own terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
